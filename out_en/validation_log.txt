@@ -1,0 +1,4 @@
+Oracle: 143/143 (100%)
+random: 32.9%
+majority: 43.4%
+All six validation checks passed.
