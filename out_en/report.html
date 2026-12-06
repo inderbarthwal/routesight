@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RouteSight report</title><style>body{font:16px/1.5 system-ui;color:#172732;max-width:1100px;margin:auto;padding:24px}table{border-collapse:collapse;width:100%;margin-bottom:2em}td,th{padding:8px;text-align:left;border-bottom:1px solid #cad4da}.scroll{overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px}figure{margin:0;border:1px solid #cad4da;padding:12px}img{width:100%}</style><h1>RouteSight evaluation</h1>
+<p>143 tasks · 68 twin pairs. Accuracy includes missing and unparseable predictions as incorrect.</p>
+<h2>Accuracy by question type</h2><div class="scroll"><table><tr><th>Agent</th><th>Overall</th><th>direct</th><th>min_changes</th><th>stops</th><th>count_interchange</th></tr>
+<tr><td>oracle</td><td>100.0% (143/143)</td><td>100.0% (46/46)</td><td>100.0% (46/46)</td><td>100.0% (44/44)</td><td>100.0% (7/7)</td></tr>
+<tr><td>random</td><td>32.9% (47/143)</td><td>56.5% (26/46)</td><td>21.7% (10/46)</td><td>22.7% (10/44)</td><td>14.3% (1/7)</td></tr>
+<tr><td>majority</td><td>43.4% (62/143)</td><td>50.0% (23/46)</td><td>50.0% (23/46)</td><td>29.5% (13/44)</td><td>42.9% (3/7)</td></tr>
+<tr><td>gemini</td><td>85.3% (122/143)</td><td>97.8% (45/46)</td><td>87.0% (40/46)</td><td>72.7% (32/44)</td><td>71.4% (5/7)</td></tr>
+</table></div>
+<h2>Accuracy by difficulty</h2><div class="scroll"><table><tr><th>Agent</th><th>Overall</th><th>easy</th><th>medium</th><th>hard</th></tr>
+<tr><td>oracle</td><td>100.0% (143/143)</td><td>100.0% (47/47)</td><td>100.0% (48/48)</td><td>100.0% (48/48)</td></tr>
+<tr><td>random</td><td>32.9% (47/143)</td><td>42.6% (20/47)</td><td>31.2% (15/48)</td><td>25.0% (12/48)</td></tr>
+<tr><td>majority</td><td>43.4% (62/143)</td><td>46.8% (22/47)</td><td>43.8% (21/48)</td><td>39.6% (19/48)</td></tr>
+<tr><td>gemini</td><td>85.3% (122/143)</td><td>97.9% (46/47)</td><td>87.5% (42/48)</td><td>70.8% (34/48)</td></tr>
+</table></div>
+<h2>Image-blind rate</h2><div class="scroll"><table><tr><th>Agent</th><th>Same answer on both twins</th><th>Pairs with two parsed answers</th></tr>
+<tr><td>oracle</td><td>0.0% (0/68)</td><td>68/68</td></tr>
+<tr><td>random</td><td>29.4% (20/68)</td><td>68/68</td></tr>
+<tr><td>majority</td><td>100.0% (68/68)</td><td>68/68</td></tr>
+<tr><td>gemini</td><td>5.9% (4/68)</td><td>68/68</td></tr>
+</table></div>
+<h2>Failure examples</h2><div class="cards">
+<figure><a href="images/t0006.png"><img loading="lazy" alt="Map for t0006" src="images/t0006.png"></a><figcaption><strong>On the Green line, how many stops is the journey from Kavra to Mirti?</strong><br>gemini: 3 · Correct: 4</figcaption></figure>
+<figure><a href="images/t0009.png"><img loading="lazy" alt="Map for t0009" src="images/t0009.png"></a><figcaption><strong>What is the minimum number of line changes needed to travel from Dormen to Navni?</strong><br>gemini: 2 · Correct: 0</figcaption></figure>
+<figure><a href="images/t0017.png"><img loading="lazy" alt="Map for t0017" src="images/t0017.png"></a><figcaption><strong>On the Red line, how many stops is the journey from Lumven to Tekva?</strong><br>gemini: 4 · Correct: 3</figcaption></figure>
+<figure><a href="images/t0018.png"><img loading="lazy" alt="Map for t0018" src="images/t0018.png"></a><figcaption><strong>On the Red line, how many stops is the journey from Lumven to Tekva?</strong><br>gemini: 2 · Correct: 4</figcaption></figure>
+<figure><a href="images/t0028.png"><img loading="lazy" alt="Map for t0028" src="images/t0028.png"></a><figcaption><strong>What is the minimum number of line changes needed to travel from Mirra to Dorti?</strong><br>gemini: 2 · Correct: 1</figcaption></figure>
+<figure><a href="images/t0029.png"><img loading="lazy" alt="Map for t0029" src="images/t0029.png"></a><figcaption><strong>What is the minimum number of line changes needed to travel from Mirra to Dorti?</strong><br>gemini: 2 · Correct: 0</figcaption></figure>
+</div></html>
